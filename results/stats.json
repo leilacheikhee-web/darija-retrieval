@@ -1,0 +1,27 @@
+{
+  "rows": 48818,
+  "train": 43937,
+  "test": 4881,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "distinct_test_english": 4804,
+  "test_english_also_in_train": 0.1283,
+  "distinct_test_arabizi": 4875,
+  "test_arabizi_also_in_train": 0.0162,
+  "distinct_test_arabic": 4867,
+  "test_arabic_also_in_train": 0.0402,
+  "translit_lexicon_words": 39931,
+  "translit_aligned_train_share": 0.921,
+  "translit_test_oov_rate": 0.1527,
+  "translit_exact_sentence_match": 0.3735,
+  "finetune": {
+    "train_pairs": 131811,
+    "steps": 1030,
+    "final_loss": 0.7235,
+    "train_seconds": 207.1,
+    "epochs": 1,
+    "batch": 128,
+    "lr": 3e-05,
+    "temperature": 0.05
+  }
+}

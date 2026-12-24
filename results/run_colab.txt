@@ -1,0 +1,54 @@
+2026/12/24 02:06:57 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/24 02:06:57 INFO mlflow.store.db.utils: Updating database tables
+2026/12/24 02:07:00 INFO mlflow.tracking.fluent: Experiment with name 'darija-retrieval' does not exist. Creating a new experiment.
+device cuda (Tesla T4)
+rows 48818  train 43937  test (queries = pool) 4881
+arabizi -> arabic    BM25 words                                   R@1 0.003  R@10 0.006  MRR 0.004
+arabizi -> arabic    BM25 character n-grams                       R@1 0.005  R@10 0.008  MRR 0.005
+arabizi -> english   BM25 words                                   R@1 0.020  R@10 0.032  MRR 0.025
+arabizi -> english   BM25 character n-grams                       R@1 0.035  R@10 0.067  MRR 0.045
+arabic -> english    BM25 words                                   R@1 0.002  R@10 0.005  MRR 0.003
+arabic -> english    BM25 character n-grams                       R@1 0.003  R@10 0.006  MRR 0.004
+arabizi -> arabic    transliterate + BM25 words                   R@1 0.888  R@10 0.957  MRR 0.912
+arabizi -> arabic    transliterate + BM25 character n-grams       R@1 0.976  R@10 0.997  MRR 0.984
+arabizi -> arabic    paraphrase-multilingual-MiniLM-L12-v2        R@1 0.015  R@10 0.038  MRR 0.021
+arabizi -> english   paraphrase-multilingual-MiniLM-L12-v2        R@1 0.013  R@10 0.028  MRR 0.017
+arabic -> english    paraphrase-multilingual-MiniLM-L12-v2        R@1 0.112  R@10 0.223  MRR 0.144
+arabizi -> arabic    LaBSE                                        R@1 0.171  R@10 0.339  MRR 0.220
+arabizi -> english   LaBSE                                        R@1 0.035  R@10 0.079  MRR 0.047
+arabic -> english    LaBSE                                        R@1 0.265  R@10 0.442  MRR 0.316
+arabizi -> arabic    multilingual-e5-small                        R@1 0.209  R@10 0.383  MRR 0.260
+arabizi -> english   multilingual-e5-small                        R@1 0.023  R@10 0.058  MRR 0.033
+arabic -> english    multilingual-e5-small                        R@1 0.098  R@10 0.221  MRR 0.132
+arabizi -> arabic    multilingual-e5-base                         R@1 0.139  R@10 0.320  MRR 0.191
+arabizi -> english   multilingual-e5-base                         R@1 0.027  R@10 0.062  MRR 0.036
+arabic -> english    multilingual-e5-base                         R@1 0.184  R@10 0.344  MRR 0.231
+arabizi -> arabic    multilingual-e5-large                        R@1 0.232  R@10 0.439  MRR 0.293
+arabizi -> english   multilingual-e5-large                        R@1 0.035  R@10 0.075  MRR 0.046
+arabic -> english    multilingual-e5-large                        R@1 0.249  R@10 0.419  MRR 0.299
+arabizi -> arabic    bge-m3                                       R@1 0.308  R@10 0.537  MRR 0.378
+arabizi -> english   bge-m3                                       R@1 0.029  R@10 0.065  MRR 0.039
+arabic -> english    bge-m3                                       R@1 0.228  R@10 0.397  MRR 0.277
+arabizi -> arabic    hybrid: transliterate + BM25 char n-grams + bge-m3 R@1 0.631  R@10 0.957  MRR 0.726
+  finetune step 100/1030 loss 3.1972 (20s)
+  finetune step 200/1030 loss 1.4762 (40s)
+  finetune step 300/1030 loss 1.1193 (60s)
+  finetune step 400/1030 loss 0.9740 (80s)
+  finetune step 500/1030 loss 0.8627 (100s)
+  finetune step 600/1030 loss 0.8148 (120s)
+  finetune step 700/1030 loss 0.7791 (141s)
+  finetune step 800/1030 loss 0.7600 (161s)
+  finetune step 900/1030 loss 0.7362 (181s)
+  finetune step 1000/1030 loss 0.7281 (201s)
+  finetune step 1030/1030 loss 0.7235 (207s)
+arabizi -> arabic    multilingual-e5-small fine-tuned on DODa train R@1 0.961  R@10 0.996  MRR 0.974
+arabizi -> english   multilingual-e5-small fine-tuned on DODa train R@1 0.346  R@10 0.625  MRR 0.429
+arabic -> english    multilingual-e5-small fine-tuned on DODa train R@1 0.508  R@10 0.745  MRR 0.583
+arabizi -> arabic (unseen targets) multilingual-e5-small                                   R@1 0.204  R@10 0.377  MRR 0.255
+arabizi -> arabic (unseen targets) multilingual-e5-small fine-tuned on DODa train          R@1 0.965  R@10 0.997  MRR 0.977
+arabizi -> english (unseen targets) multilingual-e5-small                                   R@1 0.025  R@10 0.061  MRR 0.035
+arabizi -> english (unseen targets) multilingual-e5-small fine-tuned on DODa train          R@1 0.360  R@10 0.637  MRR 0.443
+arabic -> english (unseen targets) multilingual-e5-small                                   R@1 0.102  R@10 0.228  MRR 0.137
+arabic -> english (unseen targets) multilingual-e5-small fine-tuned on DODa train          R@1 0.522  R@10 0.753  MRR 0.595
+MLflow: 36 runs in experiment 'darija-retrieval', exported to mlflow_runs.csv
+(stats.json printed here; see results/stats.json)
